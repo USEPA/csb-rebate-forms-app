@@ -119,7 +119,7 @@ function SubmissionsTableHeader() {
           <br />
           <TextWithTooltip
             text="Form Status"
-            tooltip="Draft, Edits Requested, Submitted, Withdrawn, Selected, or Not Selected" // TODO: update to reflect other statuses
+            tooltip="Draft, Edits Requested, Submitted, Needs Clarification, Withdrawn, Selected, or Not Selected"
           />
         </th>
 
@@ -1153,13 +1153,13 @@ function Submissions2022() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -2129,13 +2129,13 @@ function Submissions2023() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -2828,13 +2828,13 @@ function Submissions2024() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -2893,7 +2893,7 @@ export function Dashboard() {
             <select
               id="rebate-year"
               className={clsx(
-                "tw:rounded-md tw:border-0 tw:!text-sm tw:font-bold tw:leading-4 tw:ring-1 tw:ring-inset tw:ring-gray-300",
+                "tw:rounded-md tw:border-0 tw:!text-sm tw:leading-4 tw:font-bold tw:ring-1 tw:ring-gray-300 tw:ring-inset",
               )}
               name="rebate-year"
               onChange={(ev) => setRebateYear(ev.target.value as RebateYear)}
