@@ -172,6 +172,8 @@ export function FRFNew() {
 
   return (
     <Transition show={dialogShown}>
+      <title>New Rebate Application | Clean School Bus Rebates | US EPA</title>
+
       <Dialog
         className={clsx("tw:relative tw:z-10")}
         onClose={(_value) => navigate("/", { viewTransition: true })}
@@ -211,7 +213,7 @@ export function FRFNew() {
                 <div className="twpf">
                   <div
                     className={clsx(
-                      "tw:absolute tw:right-0 tw:top-0 tw:pr-4 tw:pt-4",
+                      "tw:absolute tw:top-0 tw:right-0 tw:pt-4 tw:pr-4",
                     )}
                   >
                     <button

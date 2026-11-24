@@ -229,6 +229,8 @@ function CloseOutRequestForm(props: { email: string }) {
 
   return (
     <div className="margin-top-2">
+      <title>2023 Close Out | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent
           children={

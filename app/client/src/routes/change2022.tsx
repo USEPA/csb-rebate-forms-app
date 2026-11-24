@@ -56,6 +56,8 @@ export function Change2022() {
 
   return (
     <div className="margin-top-2">
+      <title>2022 Change Request | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent children={staticContent.submittedChangeIntro} />
       </div>

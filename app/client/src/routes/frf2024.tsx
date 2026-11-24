@@ -352,6 +352,8 @@ function FundingRequestForm(props: { email: string }) {
 
   return (
     <div className="margin-top-2">
+      <title>2024 Rebate Application | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent
           children={

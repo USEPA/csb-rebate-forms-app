@@ -1131,6 +1131,8 @@ function Submissions2022() {
 
   return (
     <>
+      <title>2022 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2022 />}
 
       <div className="margin-top-4">
@@ -2107,6 +2109,8 @@ function Submissions2023() {
 
   return (
     <>
+      <title>2023 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2023 />}
 
       <div className="margin-top-4">
@@ -2806,6 +2810,8 @@ function Submissions2024() {
 
   return (
     <>
+      <title>2024 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2024 />}
 
       <div className="margin-top-4">

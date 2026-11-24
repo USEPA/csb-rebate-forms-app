@@ -533,6 +533,8 @@ export function Helpdesk() {
 
   return (
     <>
+      <title>Helpdesk | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent children={staticContent.helpdeskIntro} />
       </div>
