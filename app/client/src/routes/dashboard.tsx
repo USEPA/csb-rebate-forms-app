@@ -211,6 +211,7 @@ function ChangeRequests2022() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
@@ -1218,6 +1219,7 @@ function ChangeRequests2023() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
@@ -2196,6 +2198,7 @@ function ChangeRequests2024() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
