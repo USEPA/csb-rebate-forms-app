@@ -237,6 +237,8 @@ function PaymentRequestForm(props: { email: string }) {
 
   return (
     <div className="margin-top-2">
+      <title>2024 Payment Request | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent
           children={

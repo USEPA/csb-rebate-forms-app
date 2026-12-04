@@ -82,6 +82,8 @@ export function Welcome() {
 
   return (
     <>
+      <title>Welcome | Clean School Bus Rebates | US EPA</title>
+
       <h1>Clean School Bus Rebate Forms: Applicant Login</h1>
 
       {message.displayed && <Message type={message.type} text={message.text} />}

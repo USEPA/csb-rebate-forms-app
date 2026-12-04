@@ -533,6 +533,8 @@ export function Helpdesk() {
 
   return (
     <>
+      <title>Helpdesk | Clean School Bus Rebates | US EPA</title>
+
       <div className="margin-top-4">
         <MarkdownContent children={staticContent.helpdeskIntro} />
       </div>
@@ -549,7 +551,7 @@ export function Helpdesk() {
             <select
               id="rebate-year"
               className={clsx(
-                "tw:rounded-md tw:border-0 tw:!text-sm tw:font-bold tw:leading-4 tw:ring-1 tw:ring-inset tw:ring-gray-300",
+                "tw:rounded-md tw:border-0 tw:!text-sm tw:leading-4 tw:font-bold tw:ring-1 tw:ring-gray-300 tw:ring-inset",
               )}
               name="rebate-year"
               onChange={(ev) => {
@@ -567,6 +569,8 @@ export function Helpdesk() {
 
           <div className="tablet:margin-left-1">
             <fieldset className="csb-helpdesk-form-inputs usa-fieldset tablet:display-flex">
+              <legend className="usa-sr-only">Form Type:</legend>
+
               <div className="usa-radio">
                 <input
                   id="form-type-frf"
@@ -733,7 +737,7 @@ export function Helpdesk() {
                       <th scope="col">
                         <TextWithTooltip
                           text="Form Status"
-                          tooltip="Draft, Edits Requested, Submitted, Withdrawn, Selected, or Not Selected" // TODO: update to reflect other statuses
+                          tooltip="Draft, Edits Requested, Submitted, Needs Clarification, Withdrawn, Selected, or Not Selected"
                         />
                       </th>
 

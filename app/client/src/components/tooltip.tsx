@@ -18,6 +18,8 @@ export function TextWithTooltip(props: {
             className={clsx(
               "tw:m-0 tw:flex tw:rounded-full tw:border-0 tw:bg-transparent tw:p-0",
             )}
+            type="button"
+            aria-label={`${text} information`}
           >
             <svg
               className={clsx("usa-icon text-base", iconClassNames)}

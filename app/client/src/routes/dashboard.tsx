@@ -119,7 +119,7 @@ function SubmissionsTableHeader() {
           <br />
           <TextWithTooltip
             text="Form Status"
-            tooltip="Draft, Edits Requested, Submitted, Withdrawn, Selected, or Not Selected" // TODO: update to reflect other statuses
+            tooltip="Draft, Edits Requested, Submitted, Needs Clarification, Withdrawn, Selected, or Not Selected"
           />
         </th>
 
@@ -211,6 +211,7 @@ function ChangeRequests2022() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
@@ -1131,6 +1132,8 @@ function Submissions2022() {
 
   return (
     <>
+      <title>2022 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2022 />}
 
       <div className="margin-top-4">
@@ -1153,13 +1156,13 @@ function Submissions2022() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -1216,6 +1219,7 @@ function ChangeRequests2023() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
@@ -2107,6 +2111,8 @@ function Submissions2023() {
 
   return (
     <>
+      <title>2023 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2023 />}
 
       <div className="margin-top-4">
@@ -2129,13 +2135,13 @@ function Submissions2023() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -2192,6 +2198,7 @@ function ChangeRequests2024() {
           "usa-table-container--scrollable",
           "tw:!m-0 tw:p-1",
           "tw:[&_tr:last-of-type_:is(th,td)]:!border-b-0",
+          "tw:[&_th]:bg-transparent!",
         )}
         tabIndex={0}
       >
@@ -2806,6 +2813,8 @@ function Submissions2024() {
 
   return (
     <>
+      <title>2024 Rebate Forms | Clean School Bus Rebates | US EPA</title>
+
       {changeRequestsQuery.isFetching ? <Loading /> : <ChangeRequests2024 />}
 
       <div className="margin-top-4">
@@ -2828,13 +2837,13 @@ function Submissions2024() {
                   {/* blank row after all submissions but the last one */}
                   {index !== submissions.length - 1 && (
                     <tr className={clsx("tw:bg-white")}>
-                      <th
+                      <td
                         className={clsx("p-0", "tw:leading-none")}
                         scope="row"
                         colSpan={7}
                       >
                         &nbsp;
-                      </th>
+                      </td>
                     </tr>
                   )}
                 </Fragment>
@@ -2893,7 +2902,7 @@ export function Dashboard() {
             <select
               id="rebate-year"
               className={clsx(
-                "tw:rounded-md tw:border-0 tw:!text-sm tw:font-bold tw:leading-4 tw:ring-1 tw:ring-inset tw:ring-gray-300",
+                "tw:rounded-md tw:border-0 tw:!text-sm tw:leading-4 tw:font-bold tw:ring-1 tw:ring-gray-300 tw:ring-inset",
               )}
               name="rebate-year"
               onChange={(ev) => setRebateYear(ev.target.value as RebateYear)}
