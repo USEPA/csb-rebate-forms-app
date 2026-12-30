@@ -20,6 +20,8 @@ const samlStrategy = new Strategy(
     idpCert: SAML_IDP_CERT,
     privateKey: SAML_PRIVATE_KEY || null,
     signatureAlgorithm: "sha256",
+    wantAuthnResponseSigned: false,
+    wantAssertionsSigned: true,
     acceptedClockSkewMs: SAML_CLOCK_SKEW ? Number(SAML_CLOCK_SKEW) : 0,
     identifierFormat: "urn:oasis:names:tc:SAML:2.0:nameid-format:transient",
     disableRequestedAuthnContext: true,
