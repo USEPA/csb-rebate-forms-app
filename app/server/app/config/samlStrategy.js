@@ -1,4 +1,4 @@
-const { Strategy } = require("passport-saml");
+const { Strategy } = require("@node-saml/passport-saml");
 
 const {
   SERVER_URL,
@@ -17,17 +17,17 @@ const samlStrategy = new Strategy(
     callbackUrl: `${SERVER_URL}/login/assert`,
     logoutCallbackUrl: `${SERVER_URL}/logout/callback`,
     issuer: SAML_ENTITY_ID,
-    cert: SAML_IDP_CERT,
+    idpCert: SAML_IDP_CERT,
     privateKey: SAML_PRIVATE_KEY || null,
     signatureAlgorithm: "sha256",
-    acceptedClockSkewMs: SAML_CLOCK_SKEW || 0,
+    acceptedClockSkewMs: SAML_CLOCK_SKEW ? Number(SAML_CLOCK_SKEW) : 0,
     identifierFormat: "urn:oasis:names:tc:SAML:2.0:nameid-format:transient",
     disableRequestedAuthnContext: true,
   },
   // login
   function (profile, done) {
     return done(null, profile);
-  }
+  },
 );
 
 module.exports = samlStrategy;
